@@ -2,9 +2,9 @@
 
 import { useState } from "react";
 import {
-  Activity, Bell, Building2, CheckCircle2, ChevronLeft, ClipboardList,
-  FileBarChart2, GitBranch, Lightbulb, LockKeyhole, Menu, MessageSquare,
-  Plus, Search, ShieldCheck, Users, X, ArrowRight, Send, Eye, EyeOff
+  Bell, Building2, CheckCircle2, ChevronLeft, ClipboardList,
+  FileBarChart2, GitBranch, Lightbulb, LockKeyhole, Menu,
+  Search, ShieldCheck, Users, X, Send, Eye, EyeOff
 } from "lucide-react";
 
 type Area = "structure" | "reviews" | "hr-reviews" | "creative";
